@@ -10,7 +10,7 @@
 - Bun is my go-to for TypeScript projects, from development to production
 - I speak Spanish, and most of my projects are written in it
 - I've been on GitHub since January 2023, and most of what I list here is open source
-- ✨ I like cats
+- I like cats
 
 ## Projects
 
