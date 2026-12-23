@@ -3,8 +3,7 @@
 
 ## About me
 
-- 🔭 Building [Karmancos](https://karmancos.space), a set of apps that share one account
-- 🧩 I started with Minecraft plugins, including work for [Zestian](https://discord.gg/zestianmc), and I still make them
+- Building [Karmancos](https://karmancos.space), a set of apps that share one account
 - ✨ I like cats
 
 ## Projects
