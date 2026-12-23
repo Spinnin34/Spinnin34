@@ -1,51 +1,55 @@
 <h1 align="center">Hi 👋, I'm Spinnin</h1>
-<h3 align="center">A 17 years old guy that loves programming</h3>  
-<br/>  
-  
-- 🔭 Developer at [Zestian](https://discord.gg/zestianmc)
-- 🔭 Developer at [Karmancos](https://karmancos.42web.io)
-  
-
-- ❓ I'm currently learning Java & Kotlin and Minecraft related APIs (Spigot, PaperMC, Velocity, etc)
-  
-
-- ✨ I like cats
-  
-
-<br/>  
+<p align="center">I build native Windows apps in Rust, web apps with TypeScript and Bun, and Minecraft plugins in Java.</p>
 
 ## About me
-- +2 years of experience in developing plugins for Minecraft servers. I'm currently working as a plugin developer for Zestian Network. I have worked with different technologies such as MySQL among others, and programming languages such as Java and Kotlin.
 
+- 🔭 Building [Karmancos](https://karmancos.space), a set of apps that share one account
+- 🧩 I started with Minecraft plugins, including work for [Zestian](https://discord.gg/zestianmc), and I still make them
+- ✨ I like cats
+
+## Projects
+
+### Windows apps
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [KAudio](https://github.com/Spinnin34/KAudio) | Per-app volume mixer that evens out loudness and gives priority to the apps you choose. [Download](https://github.com/Spinnin34/KAudio/releases/latest) | Rust |
+| [KGen View](https://github.com/Spinnin34/KGen-View) | Native image and video viewer. [Download](https://github.com/Spinnin34/KGen-View/releases/latest) | Rust, Win32, Direct2D |
+| [KGen ESGAN](https://github.com/Spinnin34/KGen-ESGAN) | Image upscaling that runs on your own PC. [Download](https://github.com/Spinnin34/KGen-ESGAN/releases/latest) | Rust, ONNX, DirectML |
+
+### Web
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [KNote](https://github.com/Spinnin34/KNote) | Personal space for notes and ideas. [Open](https://knote.karmancos.space) | Vue, Bun, Tauri |
+| [Karmancos ID](https://github.com/Spinnin34/KarmancosID) | OpenID Connect sign-in with passkeys and two-step verification. [Open](https://id.karmancos.space) | TypeScript, Vue, Bun, MongoDB |
+| [KLoad](https://github.com/Spinnin34/KLoad) | File and folder sharing with links that expire within 24 hours | Astro, Bun, MongoDB |
+| [Karmancos Tool](https://github.com/Spinnin34/Karmancos-Tool) | File converter that works entirely in the browser | TypeScript, WebAssembly |
+
+### Minecraft
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [KarmancosUI](https://github.com/Spinnin34/KarmancosUI) | Menu library for Paper plugins, for both Java and Bedrock players | Java |
 
 ## Skills
 
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="50" /><img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /> <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /> <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mariadb.png" alt="Maria DB" height="50" />   <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/>  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="50" /> <img src="https://cdn.discordapp.com/attachments/1107295779825135683/1208748215919317072/-5-10-2023.png?ex=66001900&is=65eda400&hm=34561c43fa35fde87e14bdac2a0dd9c90ff1818ea07c7b5f3fe802f7229c67a3&" alt="sqlite" width="40" height="40"/> <img src="https://cdn.discordapp.com/attachments/903621197382709322/1218332345250091121/3fb1362dc39995e21583a4547f45c77c.png?ex=6607476a&is=65f4d26a&hm=767e05003128cf12416448b930a530499e71424d6835fab22dfc26e060c70e05&" alt="sqlite" width="40" height="40"/> 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,ts,js,java,kotlin,bun,astro,vue,react,tauri,mongodb,mysql,redis,sqlite,linux&perline=8" alt="Rust, TypeScript, JavaScript, Java, Kotlin, Bun, Astro, Vue, React, Tauri, MongoDB, MySQL, Redis, SQLite, Linux">
+</p>
 
+## Contact
 
-<br/>  
-
-
-
-## Contact with me
-<div align="center">
-<a href="https://twitter.com/spinnin34" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-<a href="https://github.com/spinnin34" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>  
-
-
-[![Discord Presence](https://lanyard.cnrad.dev/api/807665320088829973)](https://discord.com/users/807665320088829973)
-</div>  
-  
-
-<br/>  
-
+<p align="center">
+  <a href="https://twitter.com/spinnin34"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"></a>
+  <a href="https://discord.com/users/807665320088829973"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+<p align="center">
+  <a href="https://discord.com/users/807665320088829973"><img src="https://lanyard.cnrad.dev/api/807665320088829973" alt="Discord presence"></a>
+</p>
 
 ## Statistics
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=spinnin34&show_icons=true&count_private=true&hide_border=true&locale=es&theme=dracula" align="center" /></div>  
 
-<br/>  
-
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=spinnin34&show_icons=true&hide_border=true&theme=dracula" alt="GitHub statistics">
+</p>
