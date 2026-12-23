@@ -4,6 +4,12 @@
 ## About me
 
 - Building [Karmancos](https://karmancos.space), a set of apps that share one account
+- I started out writing Minecraft plugins in Java, then moved on to web apps and native Windows apps
+- Lately I work mostly in Rust, on audio, image viewing and AI upscaling
+- I like tools that do the work on your own device: KGen ESGAN upscales on your PC and Karmancos Tool converts files in your browser
+- Bun is my go-to for TypeScript projects, from development to production
+- I speak Spanish, and most of my projects are written in it
+- I've been on GitHub since January 2023, and most of what I list here is open source
 - ✨ I like cats
 
 ## Projects
